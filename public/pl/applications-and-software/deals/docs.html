@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokumentacja Deals – Metalogrom</title>
+  <meta name="description" content="Instalacja, polecenia i wskazówki dotyczące narzędzia Deals.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2a2a2a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://metalogrom.com/pl/applications-and-software/deals/docs">
+  <link rel="alternate" hreflang="en" href="https://metalogrom.com/applications-and-software/deals/docs">
+  <link rel="alternate" hreflang="pl" href="https://metalogrom.com/pl/applications-and-software/deals/docs">
+  <link rel="alternate" hreflang="x-default" href="https://metalogrom.com/applications-and-software/deals/docs">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Metalogrom">
+  <meta property="og:title" content="Dokumentacja Deals">
+  <meta property="og:description" content="Instalacja, polecenia i wskazówki dotyczące narzędzia Deals.">
+  <meta property="og:url" content="https://metalogrom.com/pl/applications-and-software/deals/docs">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:image" content="https://metalogrom.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dokumentacja Deals">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"Dokumentacja Deals","headline":"Dokumentacja Deals","description":"Instalacja, polecenia i wskazówki dotyczące narzędzia Deals.","inLanguage":"pl","url":"https://metalogrom.com/pl/applications-and-software/deals/docs","dateModified":"2026-12-10"}</script>
+</head>
+<body>
+  <header>
+    <a href="/pl/" class="logo">
+      <img src="/favicon.svg" alt="" width="32" height="32">
+      <span>METALOGROM</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-left">
+  <a href="/pl/applications-and-software/deals/">← Wstecz</a>
+  <h1>Dokumentacja Deals</h1>
+
+  <ul class="toc" aria-label="Spis treści">
+    <li><a href="#introduction">Wprowadzenie</a></li>
+    <li><a href="#installation">Instalacja</a></li>
+    <li><a href="#commands">Polecenia</a></li>
+    <li><a href="#tips">Wskazówki</a></li>
+    <li><a href="#help">Pomoc</a></li>
+  </ul>
+
+  <h2 id="introduction">Wprowadzenie</h2>
+  <p>
+    Deals jest przede wszystkim narzędziem biznesowym, ale osoby prywatne mogą z niego korzystać równie skutecznie.
+    Utwórz ogłoszenie o tym, czego potrzebujesz, na przykład o usłudze HVAC. Deals zamienia je na
+    reprezentację liczbową (embedding), dzięki czemu dostawcy mogą Cię znaleźć za pomocą wyszukiwania semantycznego.
+  </p>
+  <p>
+    Działa to również w drugą stronę: opisz szczegółowo swoją ofertę, a Deals dopasuje ją do
+    istniejących ogłoszeń i wskaże klientów, którzy jej potrzebują. Im dokładniejszy opis,
+    tym lepsze dopasowania.
+  </p>
+
+  <h2 id="installation">Instalacja</h2>
+  <p>
+    Do obsługi Deals potrzebujesz wiersza poleceń, ponieważ Deals jest narzędziem CLI (Command Line Interface).
+    Każdy system operacyjny ma własny:
+  </p>
+
+  <ul>
+    <li><strong>Windows:</strong> naciśnij <kbd>Win</kbd>, wpisz <kbd>PowerShell</kbd> lub <kbd>Terminal</kbd> i naciśnij <kbd>Enter</kbd>.</li>
+    <li><strong>macOS:</strong> naciśnij <kbd>Cmd</kbd> + <kbd>Spacja</kbd>, wpisz <kbd>Terminal</kbd> i naciśnij <kbd>Enter</kbd>.</li>
+    <li><strong>Linux:</strong> w większości dystrybucji naciśnij <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> albo wyszukaj <kbd>Terminal</kbd> w menu aplikacji.</li>
+  </ul>
+
+  <h2 id="commands">Polecenia</h2>
+  <p>Wartości tekstowe umieszczaj w cudzysłowie. Uruchom <code>deals help</code>, aby zobaczyć tę listę w terminalu.</p>
+
+  <ul>
+    <li>
+      <code>deals buy --content "Looking for HVAC service" --email you@example.com --phone "+48 123 456 789"</code><br>
+      Dodaje ogłoszenie kupna. Tekst jest publiczny, a Twój e-mail i telefon pozostają prywatne.
+    </li>
+    <li>
+      <code>deals sell --content "Used road bike, size M"</code><br>
+      Zwraca do 20 pasujących kupujących, uszeregowanych według wyniku.
+    </li>
+    <li>
+      <code>deals sell add --content "..."</code>, <code>deals sell list</code>, <code>deals sell 1</code>, <code>deals sell delete 1</code><br>
+      Zapisuje ofertę lokalnie, wyświetla zapisane oferty, wyszukuje za pomocą oferty o podanym ID lub ją usuwa.
+    </li>
+    <li>
+      <code>deals unlock 12</code>, <code>deals unlocked list</code><br>
+      Odblokowuje dane kontaktowe kupującego o podanym ID za 5 USD lub wyświetla już odblokowane. Jeśli przerwiesz polecenie, uruchom je ponownie, aby wznowić bez podwójnej opłaty.
+    </li>
+    <li>
+      <code>deals update</code>, <code>deals version</code>, <code>deals help</code><br>
+      Aktualizuje do najnowszej wersji, pokazuje zainstalowaną wersję lub wyświetla pomoc.
+    </li>
+  </ul>
+
+  <h2 id="tips">Wskazówki</h2>
+  <p>
+    Deals dopasowuje według znaczenia, a nie dokładnych słów, więc jakość tekstu w <code>--content</code>
+    decyduje o jakości wyników. Krótki lub niejasny tekst daje niejasne dopasowania.
+  </p>
+  <p>
+    Deals to dwustronny rynek. Kupujący opisują, czego potrzebują (popyt), a sprzedający, co oferują (podaż).
+    Dobre dopasowania zależą od obu stron: aby znaleźć właściwych klientów poleceniem <code>sell</code>, Twoja oferta musi być równie szczegółowa jak dobre ogłoszenie <code>buy</code>.
+  </p>
+
+  <ul>
+    <li><strong>Bądź konkretny.</strong> Podaj, co to jest, w jakim jest stanie, jaki ma rozmiar lub ilość oraz najważniejsze szczegóły.</li>
+    <li><strong>Dodaj kontekst.</strong> Lokalizacja, budżet, termin lub częstotliwość potrzeby pomagają zawęzić wyniki.</li>
+    <li><strong>Używaj prostego języka.</strong> Pisz tak, jak wyjaśniłbyś to osobie. Unikaj list słów kluczowych i skrótów.</li>
+    <li><strong>Jedna rzecz na ogłoszenie.</strong> Mieszane ogłoszenia rozmywają dopasowanie. Utwórz osobne ogłoszenia.</li>
+    <li><strong>Nigdy nie umieszczaj danych prywatnych w tekście.</strong> Tekst ogłoszenia kupna jest widoczny dla sprzedających. Dane kontaktowe podawaj w <code>--email</code> i <code>--phone</code>.</li>
+  </ul>
+
+  <p>Przykłady popytu (<code>deals buy</code>):</p>
+  <ul>
+    <li>
+      <strong>Słabo:</strong> <code>"bike"</code><br>
+      <strong>Lepiej:</strong> <code>"Used road bike, size M, aluminum frame, 2019 or newer, budget up to 500 USD, pickup in Warsaw"</code>
+    </li>
+    <li>
+      <strong>Słabo:</strong> <code>"HVAC"</code><br>
+      <strong>Lepiej:</strong> <code>"Looking for a technician to install and service a split air conditioner in a 60 m² apartment in Krakow, ideally this month"</code>
+    </li>
+  </ul>
+
+  <p>Przykłady podaży (<code>deals sell</code>):</p>
+  <ul>
+    <li>
+      <strong>Słabo:</strong> <code>"web design"</code><br>
+      <strong>Lepiej:</strong> <code>"Freelance web designer offering 5-page business websites, mobile-friendly, delivery within 2 weeks"</code>
+    </li>
+    <li>
+      <strong>Słabo:</strong> <code>"air conditioning"</code><br>
+      <strong>Lepiej:</strong> <code>"Certified HVAC company installing and servicing split air conditioners in apartments and houses in Krakow, available within a week"</code>
+    </li>
+  </ul>
+
+  <h2 id="help">Pomoc</h2>
+  <p>
+    Masz problem lub pytanie? Napisz do nas: <a href="mailto:deals@metalogrom.com">deals@metalogrom.com</a>.
+  </p>
+</section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Metalogrom</p>
+  </footer>
+</body>
+</html>

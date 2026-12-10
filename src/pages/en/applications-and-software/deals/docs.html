@@ -1,0 +1,114 @@
+---
+title: Deals Docs
+description: Installation, commands, and tips on how to use Deals.
+updated: 2026-12-10
+---
+<section class="page-left">
+  <a href="/applications-and-software/deals/">← Back</a>
+  <h1>Deals Docs</h1>
+
+  <ul class="toc" aria-label="Table of contents">
+    <li><a href="#introduction">Introduction</a></li>
+    <li><a href="#installation">Installation</a></li>
+    <li><a href="#commands">Commands</a></li>
+    <li><a href="#tips">Tips</a></li>
+    <li><a href="#help">Help</a></li>
+  </ul>
+
+  <h2 id="introduction">Introduction</h2>
+  <p>
+    Deals is primarily a business tool, but individuals can use it just as effectively.
+    Create a listing for anything you need, such as HVAC service. Deals converts it into a
+    numeric representation (an embedding), so suppliers can find you through semantic search.
+  </p>
+  <p>
+    The reverse works too: describe your offer in detail, and Deals matches it against
+    existing listings to surface customers who need it. The more specific the description,
+    the better the matches.
+  </p>
+
+  <h2 id="installation">Installation</h2>
+  <p>
+    To interact with Deals you need to use the command line, as Deals is a CLI (Command Line Interface) tool.
+    Every computer operating system has one:
+  </p>
+
+  <ul>
+    <li><strong>Windows:</strong> press <kbd>Win</kbd>, type <kbd>PowerShell</kbd> or <kbd>Terminal</kbd>, and press <kbd>Enter</kbd>.</li>
+    <li><strong>macOS:</strong> press <kbd>Cmd</kbd> + <kbd>Space</kbd>, type <kbd>Terminal</kbd>, and press <kbd>Enter</kbd>.</li>
+    <li><strong>Linux:</strong> press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> on most distributions, or search for <kbd>Terminal</kbd> in your applications menu.</li>
+  </ul>
+
+  <h2 id="commands">Commands</h2>
+  <p>Wrap text values in quotes. Run <code>deals help</code> to see this list in your terminal.</p>
+
+  <ul>
+    <li>
+      <code>deals buy --content "Looking for HVAC service" --email you@example.com --phone "+48 123 456 789"</code><br>
+      Posts a wanted listing. The text is public; your email and phone stay private.
+    </li>
+    <li>
+      <code>deals sell --content "Used road bike, size M"</code><br>
+      Returns up to 20 matching buyers, ranked by score.
+    </li>
+    <li>
+      <code>deals sell add --content "..."</code>, <code>deals sell list</code>, <code>deals sell 1</code>, <code>deals sell delete 1</code><br>
+      Saves an offer locally, lists saved offers, searches with one by ID, or deletes it.
+    </li>
+    <li>
+      <code>deals unlock 12</code>, <code>deals unlocked list</code><br>
+      Unlocks a buyer's contact details by its ID for $5, or shows the ones you already unlocked. If you stop the command, run it again to resume without paying twice.
+    </li>
+    <li>
+      <code>deals update</code>, <code>deals version</code>, <code>deals help</code><br>
+      Updates to the latest version, shows the installed version, or shows help.
+    </li>
+  </ul>
+
+  <h2 id="tips">Tips</h2>
+  <p>
+    Deals matches by meaning, not exact words, so the quality of your <code>--content</code> text
+    decides the quality of your results. Short or vague text gives vague matches.
+  </p>
+  <p>
+    Deals is a two-sided marketplace. Buyers write what they need (demand), and sellers write what they offer (supply).
+    Good matches depend on both sides: to find the right customers with <code>sell</code>, your offer needs to be as detailed as a good <code>buy</code> listing.
+  </p>
+
+  <ul>
+    <li><strong>Be specific.</strong> Include what it is, its condition, size or quantity, and any key details.</li>
+    <li><strong>Add context.</strong> Location, budget, deadline, or how often you need it all help narrow results.</li>
+    <li><strong>Use plain language.</strong> Write the way you would explain it to a person. Skip keyword lists and abbreviations.</li>
+    <li><strong>One item per listing.</strong> Mixed listings blur the match. Create separate listings instead.</li>
+    <li><strong>Never put private details in the text.</strong> Buy listing text is visible to sellers. Use <code>--email</code> and <code>--phone</code> for contact info.</li>
+  </ul>
+
+  <p>Demand examples (<code>deals buy</code>):</p>
+  <ul>
+    <li>
+      <strong>Weak:</strong> <code>"bike"</code><br>
+      <strong>Better:</strong> <code>"Used road bike, size M, aluminum frame, 2019 or newer, budget up to 500 USD, pickup in Warsaw"</code>
+    </li>
+    <li>
+      <strong>Weak:</strong> <code>"HVAC"</code><br>
+      <strong>Better:</strong> <code>"Looking for a technician to install and service a split air conditioner in a 60 m² apartment in Krakow, ideally this month"</code>
+    </li>
+  </ul>
+
+  <p>Supply examples (<code>deals sell</code>):</p>
+  <ul>
+    <li>
+      <strong>Weak:</strong> <code>"web design"</code><br>
+      <strong>Better:</strong> <code>"Freelance web designer offering 5-page business websites, mobile-friendly, delivery within 2 weeks"</code>
+    </li>
+    <li>
+      <strong>Weak:</strong> <code>"air conditioning"</code><br>
+      <strong>Better:</strong> <code>"Certified HVAC company installing and servicing split air conditioners in apartments and houses in Krakow, available within a week"</code>
+    </li>
+  </ul>
+
+  <h2 id="help">Help</h2>
+  <p>
+    Stuck or have a question? Email us at <a href="mailto:deals@metalogrom.com">deals@metalogrom.com</a>.
+  </p>
+</section>

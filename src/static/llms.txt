@@ -1,0 +1,18 @@
+# Metalogrom
+
+> A curated portfolio of low-complexity, high-utility solutions for everyday problems. Results may vary. Side effects may include fun.
+
+## Applications & Software
+
+- [Cities]({{site}}/applications-and-software/cities/): Free chat app for your city. Find your city, join its room, and talk with people nearby. No account needed.
+- [Deals]({{site}}/applications-and-software/deals/): Semantic search marketplace that helps buyers and sellers find each other. Read the docs to get started.
+- [Deals Docs]({{site}}/applications-and-software/deals/docs/): Installation, commands, and tips on how to use Deals.
+
+## Others
+
+- [Contact]({{site}}/contact/): Reach out by email for questions or feedback.
+- [Settings]({{site}}/settings/): Site settings and preferences.
+
+## Locales
+
+- [Polski]({{site}}/pl/): Polish version of the website
