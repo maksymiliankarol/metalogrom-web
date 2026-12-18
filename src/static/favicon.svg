@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
   <defs>
     <pattern id="stripes" width="300" height="20.4286" patternUnits="userSpaceOnUse">
-      <rect width="300" height="14" fill="#738710"/>
+      <rect width="300" height="14" fill="#000000"/>
     </pattern>
   </defs>
   <path fill="url(#stripes)" d="M0 0H300V300H0Z M60 60V240H240V60Z M0 0H300L150 300Z M97.1 60L150 165.8L202.9 60Z"/>

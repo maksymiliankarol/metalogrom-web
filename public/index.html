@@ -6,7 +6,7 @@
   <title>Home – Metalogrom</title>
   <meta name="description" content="Who we are and what we do.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#2a2a2a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://metalogrom.com/">
   <link rel="alternate" hreflang="en" href="https://metalogrom.com/">
   <link rel="alternate" hreflang="pl" href="https://metalogrom.com/pl/">
@@ -30,22 +30,29 @@
 <body>
   <header>
     <a href="/" class="logo">
-      <img src="/favicon.svg" alt="" width="32" height="32">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="44" height="44" aria-hidden="true">
+        <defs>
+          <pattern id="stripes" width="300" height="20.4286" patternUnits="userSpaceOnUse">
+            <rect width="300" height="14" fill="currentColor"/>
+          </pattern>
+        </defs>
+        <path fill="url(#stripes)" d="M0 0H300V300H0Z M60 60V240H240V60Z M0 0H300L150 300Z M97.1 60L150 165.8L202.9 60Z"/>
+      </svg>
       <span>METALOGROM</span>
     </a>
   </header>
 
   <main>
-    <section class="page-center">
-  <p>
-    A curated portfolio of low-complexity, high-utility solutions for everyday problems.
+    <section>
+  <h2>
+    A curated portfolio of low-complexity, high-utility solutions for everyday problems.<br>
     Results may vary. Side effects may include fun.
-  </p>
-  <div class="grid-links">
-    <a href="/applications-and-software/">Applications & Software</a>
-    <a href="/settings/">Settings</a>
-    <a href="/contact/">Contact</a>
-  </div>
+  </h2>
+  <ol>
+    <li><a href="/applications-and-software/">Applications & Software</a></li>
+    <li><a href="/settings/">Settings</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ol>
 </section>
 
   </main>

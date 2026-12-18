@@ -6,7 +6,7 @@
   <title>O nas – Metalogrom</title>
   <meta name="description" content="Kim jesteśmy i czym się zajmujemy.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#2a2a2a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://metalogrom.com/pl/">
   <link rel="alternate" hreflang="en" href="https://metalogrom.com/">
   <link rel="alternate" hreflang="pl" href="https://metalogrom.com/pl/">
@@ -29,23 +29,30 @@
 </head>
 <body>
   <header>
-    <a href="/pl/" class="logo">
-      <img src="/favicon.svg" alt="" width="32" height="32">
+    <a href="/" class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="44" height="44" aria-hidden="true">
+        <defs>
+          <pattern id="stripes" width="300" height="20.4286" patternUnits="userSpaceOnUse">
+            <rect width="300" height="14" fill="currentColor"/>
+          </pattern>
+        </defs>
+        <path fill="url(#stripes)" d="M0 0H300V300H0Z M60 60V240H240V60Z M0 0H300L150 300Z M97.1 60L150 165.8L202.9 60Z"/>
+      </svg>
       <span>METALOGROM</span>
     </a>
   </header>
 
   <main>
-    <section class="page-center">
-  <p>
+    <section>
+  <h2>
     Kolekcja prostych i użytecznych rozwiązań dla codziennych wyzwań.
     Rezultaty mogą być różne. Wśród skutków ubocznych może wystąpić radość.
-  </p>
-  <div class="grid-links">
-    <a href="/pl/applications-and-software">Aplikacje i oprogramowanie</a>
-    <a href="/pl/settings">Ustawienia</a>
-    <a href="/pl/contact">Kontakt</a>
-  </div>
+  </h2>
+  <ol>
+    <li><a href="/pl/applications-and-software">Aplikacje i oprogramowanie</a></li>
+    <li><a href="/pl/settings">Ustawienia</a></li>
+    <li><a href="/pl/contact">Kontakt</a></li>
+  </ol>
 </section>
 
   </main>

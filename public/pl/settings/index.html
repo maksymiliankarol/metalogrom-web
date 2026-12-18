@@ -6,7 +6,7 @@
   <title>Ustawienia – Metalogrom</title>
   <meta name="description" content="Preferencje i ustawienia strony.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#2a2a2a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://metalogrom.com/pl/settings/">
   <link rel="alternate" hreflang="en" href="https://metalogrom.com/settings/">
   <link rel="alternate" hreflang="pl" href="https://metalogrom.com/pl/settings/">
@@ -29,14 +29,21 @@
 </head>
 <body>
   <header>
-    <a href="/pl/" class="logo">
-      <img src="/favicon.svg" alt="" width="32" height="32">
+    <a href="/" class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="44" height="44" aria-hidden="true">
+        <defs>
+          <pattern id="stripes" width="300" height="20.4286" patternUnits="userSpaceOnUse">
+            <rect width="300" height="14" fill="currentColor"/>
+          </pattern>
+        </defs>
+        <path fill="url(#stripes)" d="M0 0H300V300H0Z M60 60V240H240V60Z M0 0H300L150 300Z M97.1 60L150 165.8L202.9 60Z"/>
+      </svg>
       <span>METALOGROM</span>
     </a>
   </header>
 
   <main>
-    <section class="page-left">
+    <section>
   <a href="/pl/">← Wstecz</a>
   <h1>Ustawienia</h1>
   <h2>Język</h2>
