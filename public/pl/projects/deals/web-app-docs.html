@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deals – Dokumentacja aplikacji webowej – Metalogrom</title>
+  <meta name="description" content="Jak dodać ogłoszenie, znaleźć kupujących i odblokować dane kontaktowe w aplikacji webowej Deals.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://metalogrom.com/pl/projects/deals/web-app-docs">
+  <link rel="alternate" hreflang="en" href="https://metalogrom.com/projects/deals/web-app-docs">
+  <link rel="alternate" hreflang="pl" href="https://metalogrom.com/pl/projects/deals/web-app-docs">
+  <link rel="alternate" hreflang="x-default" href="https://metalogrom.com/projects/deals/web-app-docs">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Metalogrom">
+  <meta property="og:title" content="Deals – Dokumentacja aplikacji webowej">
+  <meta property="og:description" content="Jak dodać ogłoszenie, znaleźć kupujących i odblokować dane kontaktowe w aplikacji webowej Deals.">
+  <meta property="og:url" content="https://metalogrom.com/pl/projects/deals/web-app-docs">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:image" content="https://metalogrom.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deals – Dokumentacja aplikacji webowej">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"Deals – Dokumentacja aplikacji webowej","headline":"Deals – Dokumentacja aplikacji webowej","description":"Jak dodać ogłoszenie, znaleźć kupujących i odblokować dane kontaktowe w aplikacji webowej Deals.","inLanguage":"pl","url":"https://metalogrom.com/pl/projects/deals/web-app-docs","dateModified":"2026-12-28"}</script>
+</head>
+<body>
+  <header>
+    <a href="/pl/" class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="44" height="44" aria-hidden="true">
+        <defs>
+          <pattern id="stripes" width="300" height="20.4286" patternUnits="userSpaceOnUse">
+            <rect width="300" height="14" fill="currentColor"/>
+          </pattern>
+        </defs>
+        <path fill="url(#stripes)" d="M0 0H300V300H0Z M60 60V240H240V60Z M0 0H300L150 300Z M97.1 60L150 165.8L202.9 60Z"/>
+      </svg>
+      <span>METALOGROM</span>
+    </a>
+  </header>
+
+  <main>
+    <section>
+  <a href="/pl/projects/deals/">← Wstecz</a>
+  <h1>Deals – Dokumentacja aplikacji webowej</h1>
+  <em>Aktualizowano: 28/12/2026</em>
+
+  <ul aria-label="Spis treści">
+    <li><a href="#introduction">Wprowadzenie</a></li>
+    <li><a href="#buy">Kupno</a></li>
+    <li><a href="#sell">Sprzedaż</a></li>
+    <li><a href="#unlock">Odblokowanie kontaktów</a></li>
+    <li><a href="#data">Twoje dane</a></li>
+    <li><a href="#pricing">Cennik i zasady ogłoszeń</a></li>
+    <li><a href="#help">Pomoc</a></li>
+  </ul>
+
+  <h2 id="introduction">Wprowadzenie</h2>
+  <p>
+    Deals to rynek B2B dla zakupów o dużej wartości, takich jak maszyny używane, produkcja na zamówienie i usługi specjalistyczne.
+    Kupujący opisują, czego potrzebują, i podają budżet. Sprzedający opisują swoją ofertę, a Deals wyszukuje pasujące zapytania według znaczenia.
+  </p>
+  <p>Aplikacja działa pod adresem <a href="https://deals.metalogrom.com">deals.metalogrom.com</a>. Nie potrzebujesz konta.</p>
+
+  <h2 id="buy">Kupno</h2>
+  <ol>
+    <li>Otwórz <strong>Buy</strong>.</li>
+    <li>Opisz, czego potrzebujesz. Nie podawaj danych kontaktowych ani nazw firm.</li>
+    <li>Wpisz e-mail, telefon i przedział budżetu.</li>
+    <li>Kliknij <strong>Post</strong>.</li>
+  </ol>
+  <p>Sprzedający widzą Twój opis. E-mail i telefon otrzyma tylko sprzedający, który odblokuje ogłoszenie, i skontaktuje się z Tobą bezpośrednio.</p>
+
+  <h2 id="sell">Sprzedaż</h2>
+  <ol>
+    <li>Otwórz <strong>Sell</strong>.</li>
+    <li>W dolnym wierszu, w kolumnie <strong>Description</strong>, wpisz swoją ofertę i naciśnij Enter. Nową linię wstawisz za pomocą Shift+Enter.</li>
+    <li>Kliknij <strong>Search</strong>, aby zobaczyć do 20 pasujących zapytań.</li>
+  </ol>
+  <p>Oferta zapisuje się w przeglądarce. Kliknij <strong>Search</strong> ponownie, aby odświeżyć wyniki. Kliknij skrócony opis, aby przeczytać go w całości.</p>
+
+  <h2 id="unlock">Odblokowanie kontaktów</h2>
+  <ol>
+    <li>Kliknij <strong>Unlock</strong> przy wybranym wyniku.</li>
+    <li>Sprawdź cenę i zapłać na stronie Stripe.</li>
+    <li>Wrócisz do <strong>Sell</strong>, a e-mail i telefon pojawią się w kolumnie <strong>Unlocked</strong>.</li>
+  </ol>
+  <p>Jeśli dane kontaktowe nie pojawią się od razu po płatności, odśwież stronę za chwilę.</p>
+
+  <h2 id="data">Twoje dane</h2>
+  <p>Twoje oferty, wyniki wyszukiwania i odblokowane kontakty są zapisane tylko w tej przeglądarce. Wyczyszczenie danych witryny je usunie, więc zachowaj kopię potrzebnych kontaktów.</p>
+  <p>Przy usuwaniu wiersza z odblokowanymi kontaktami musisz potwierdzić, że zostały zapisane.</p>
+
+  <h2 id="pricing">Cennik i zasady ogłoszeń</h2>
+  <ul>
+    <li><strong>Bezpłatne ogłoszenia:</strong> płacą tylko sprzedający, i tylko za odblokowanie danych kontaktowych.</li>
+    <li><strong>Cena odblokowania:</strong> 0,5% środka przedziału budżetu kupującego, minimum 10 USD i maksimum 500 USD.</li>
+    <li><strong>Wyłączność:</strong> ogłoszenie może odblokować tylko jeden sprzedający. Jeśli ktoś zapłaci wcześniej, Twoja płatność zostanie automatycznie zwrócona.</li>
+    <li><strong>Czas trwania:</strong> ogłoszenie jest dostępne przez 7 dni, chyba że zostanie wcześniej odblokowane.</li>
+    <li><strong>Budżet:</strong> pełne kwoty w USD. Maksimum może być co najwyżej 5 razy większe niż minimum.</li>
+    <li><strong>Opis:</strong> od 10 do 1000 znaków.</li>
+    <li><strong>Limity:</strong> do 5 wyszukiwań i 5 ogłoszeń na minutę.</li>
+  </ul>
+
+  <h2 id="help">Pomoc</h2>
+  <p>Masz problem lub pytanie? Napisz do nas: <a href="mailto:deals@metalogrom.com">deals@metalogrom.com</a>.</p>
+</section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Metalogrom</p>
+  </footer>
+</body>
+</html>
